@@ -8,5 +8,5 @@ class calculator:
         return a+b #declaring the return value by "return" keyword
 c = calculator()
 print(c.name, c.color)
-result = c.add #initializing and calling the metod by creating the separate var
+result = c.add #initializing and calling the method by creating the separate var
 print(result)
